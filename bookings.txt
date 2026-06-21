@@ -1,0 +1,7 @@
+Customer: Aashi Mishra
+Phone: 9876543210
+Room Number: 301
+Category: Suite
+Days: 5
+Total Amount: ?20000.0
+-------------------------------------
